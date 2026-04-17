@@ -6,7 +6,7 @@
     "@bazel/bazelisk": "latest",
     "@bazel/buildifier": "^3.0.0",
     "@bazel/ibazel": "^0.13.1",
-    "@bazel/typescript": "^1.6.1",
+    "@bazel/typescript": "^5.8.1",
     "typescript": "^3.9.2"
   },
   "scripts": {
